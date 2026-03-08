@@ -6,7 +6,11 @@
       "Bash(powershell -Command \"where.exe node 2>&1; where.exe npm 2>&1\")",
       "Bash(cmd.exe /c \"where npm 2>nul && where node 2>nul\")",
       "Bash(cmd.exe /c \"cd C:\\\\Users\\\\PC\\\\Desktop\\\\Projetos\\\\RESET && node --version && npm --version\")",
-      "mcp__Claude_Preview__preview_start"
+      "mcp__Claude_Preview__preview_start",
+      "Bash(git config user.name \"gustavolacerdad1231231\")",
+      "Bash(git config user.email \"lacerdagustavo2105@gmail.com\")",
+      "Bash(git config user.name)",
+      "Bash(git config user.email)"
     ]
   }
 }
